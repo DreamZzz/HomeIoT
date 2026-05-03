@@ -1,0 +1,12 @@
+{
+  "name": "homeiot-device-simulator",
+  "version": "1.0.0",
+  "description": "MQTT device simulator for HomeIoT - simulates a real smart light",
+  "main": "simulator.js",
+  "scripts": {
+    "start": "node simulator.js"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.0"
+  }
+}

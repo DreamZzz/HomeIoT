@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile *)",
+      "Bash(npm install *)",
+      "Bash(curl -s http://localhost:3001)",
+      "mcp__Claude_in_Chrome__list_connected_browsers",
+      "Bash(curl -s -X POST http://localhost:8080/api/v1/auth/demo-login -H \"Content-Type: application/json\" -d '{}')",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s -X POST http://localhost:3001/api/v1/auth/demo-login -H \"Content-Type: application/json\" -d '{}')",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'   Token: {d[\\\\\"token\\\\\"][:30]}...'\\)\")",
+      "Bash(curl -s http://localhost:3001/api/v1/devices/categories)",
+      "Bash(python3 -c \"import sys,json; print\\(f'   品类数: {len\\(json.load\\(sys.stdin\\)\\)}'\\)\")",
+      "Bash(psql -h localhost -U app_user -d homeiot_db -c \"SELECT 'devices:' || COUNT\\(*\\)::text FROM devices; SELECT 'homes:' || COUNT\\(*\\)::text FROM homes; SELECT 'categories:' || COUNT\\(*\\)::text FROM device_categories;\")",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' http://localhost:8080__TRACKED_VAR__)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' http://localhost:3001__TRACKED_VAR__)",
+      "Bash(python3 -c \"import sys,json; print\\(f'  Categories: {len\\(json.load\\(sys.stdin\\)\\)}'\\)\")",
+      "Bash(brew install *)",
+      "Bash(curl -s http://localhost:18083/api/v5/status)",
+      "Bash(nc -w 2 localhost 1883)",
+      "Bash(curl -s http://localhost:8080/api/v1/auth/captcha)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}

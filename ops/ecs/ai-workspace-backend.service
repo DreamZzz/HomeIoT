@@ -1,0 +1,16 @@
+[Unit]
+Description=AI Workspace Template Backend
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+User=deploy
+WorkingDirectory=/opt/ai-workspace-template/backend/current
+EnvironmentFile=/opt/ai-workspace-template/backend/shared/.env
+ExecStart=/usr/bin/java -jar /opt/ai-workspace-template/backend/current/app.jar --spring.profiles.active=${SPRING_PROFILES_ACTIVE}
+SuccessExitStatus=143
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

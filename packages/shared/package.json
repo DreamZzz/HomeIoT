@@ -1,0 +1,13 @@
+{
+  "name": "@homeiot/shared",
+  "version": "0.0.1",
+  "description": "Shared models, API client, and utilities for HomeIoT",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "dependencies": {
+    "axios": "^1.7.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  }
+}

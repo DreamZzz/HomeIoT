@@ -1,0 +1,26 @@
+export const SceneType = {
+  MANUAL: 'MANUAL',
+  AUTOMATION: 'AUTOMATION',
+  SCHEDULE: 'SCHEDULE',
+};
+
+export const SceneTriggerType = {
+  MANUAL: 'MANUAL',
+  SCHEDULE: 'SCHEDULE',
+  DEVICE_STATE: 'DEVICE_STATE',
+  SENSOR_VALUE: 'SENSOR_VALUE',
+  SUNRISE_SUNSET: 'SUNRISE_SUNSET',
+  LOCATION: 'LOCATION',
+};
+
+export const SceneActionType = {
+  DEVICE_COMMAND: 'DEVICE_COMMAND',
+  DELAY: 'DELAY',
+  NOTIFICATION: 'NOTIFICATION',
+  SCENE_ACTIVATE: 'SCENE_ACTIVATE',
+};
+
+export const SceneStatus = {
+  ENABLED: 'ENABLED',
+  DISABLED: 'DISABLED',
+};

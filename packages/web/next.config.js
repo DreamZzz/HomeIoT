@@ -1,0 +1,19 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  transpilePackages: ['antd', '@ant-design/icons'],
+  // Proxy API requests to Spring Boot backend
+  async rewrites() {
+    return [
+      {
+        source: '/api/:path*',
+        destination: 'http://localhost:8080/api/:path*',
+      },
+      {
+        source: '/ws',
+        destination: 'http://localhost:8080/ws',
+      },
+    ];
+  },
+};
+
+module.exports = nextConfig;

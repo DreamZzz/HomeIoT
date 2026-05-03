@@ -1,0 +1,1275 @@
+{
+  "sourceOfTruth": {
+    "entities": "backend/src/main/java/**/model/*.java",
+    "dtoClasses": "backend/src/main/java/**/dto/*.java"
+  },
+  "outputs": {
+    "frontendModels": "frontend/src/shared/models/generatedContracts.js",
+    "swiftCodable": "frontend/ios/frontend/Generated/APIContractModels.swift"
+  },
+  "entityContracts": [
+    {
+      "name": "User",
+      "entity": "backend/src/main/java/com/quickstart/template/contexts/account/domain/User.java",
+      "dto": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/UserDTO.java",
+      "entityHash": "87f0cc3e54a73e2db3f6eec552e69b378d255e4189a132a003c363a5e7aa7c2f",
+      "dtoHash": "3893108b491f47861ff33e3883fa853adb32e5d8af14d6aa6b4e73cb10f0f810",
+      "expectedSharedFields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "username",
+          "javaType": "String"
+        },
+        {
+          "name": "displayName",
+          "javaType": "String"
+        },
+        {
+          "name": "email",
+          "javaType": "String"
+        },
+        {
+          "name": "phone",
+          "javaType": "String"
+        },
+        {
+          "name": "avatarUrl",
+          "javaType": "String"
+        },
+        {
+          "name": "bio",
+          "javaType": "String"
+        },
+        {
+          "name": "gender",
+          "javaType": "String"
+        },
+        {
+          "name": "birthday",
+          "javaType": "LocalDate"
+        },
+        {
+          "name": "region",
+          "javaType": "String"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "updatedAt",
+          "javaType": "LocalDateTime"
+        }
+      ],
+      "dtoOnlyFields": [],
+      "problems": []
+    }
+  ],
+  "dtoModels": [
+    {
+      "className": "AuthErrorResponse",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/AuthErrorResponse.java",
+      "sourceHash": "bdda970917e1862b250d3678b351fd6441dbc0daa34b888999b8db98bc4680c7",
+      "fields": [
+        {
+          "name": "code",
+          "javaType": "String"
+        },
+        {
+          "name": "message",
+          "javaType": "String"
+        },
+        {
+          "name": "captchaRequired",
+          "javaType": "boolean"
+        },
+        {
+          "name": "remainingAttempts",
+          "javaType": "Integer"
+        }
+      ]
+    },
+    {
+      "className": "AuthRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/AuthRequest.java",
+      "sourceHash": "eb505118e1906169101fddfb2e8fa8153d560bf8495c2588b523aeb4bc56763c",
+      "fields": [
+        {
+          "name": "username",
+          "javaType": "String"
+        },
+        {
+          "name": "email",
+          "javaType": "String"
+        },
+        {
+          "name": "password",
+          "javaType": "String"
+        },
+        {
+          "name": "phone",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "AuthResponse",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/AuthResponse.java",
+      "sourceHash": "e2e937bfc05f61068e949546fea3d57baef22823c1e83af372b3ab068aafbae9",
+      "fields": [
+        {
+          "name": "token",
+          "javaType": "String"
+        },
+        {
+          "name": "type",
+          "javaType": "String"
+        },
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "username",
+          "javaType": "String"
+        },
+        {
+          "name": "displayName",
+          "javaType": "String"
+        },
+        {
+          "name": "email",
+          "javaType": "String"
+        },
+        {
+          "name": "phone",
+          "javaType": "String"
+        },
+        {
+          "name": "avatarUrl",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "CaptchaResponse",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/CaptchaResponse.java",
+      "sourceHash": "371a9294828a164573b6151faba1f3d15d18af4e18436ee4fab39f223c28f6b8",
+      "fields": [
+        {
+          "name": "captchaId",
+          "javaType": "String"
+        },
+        {
+          "name": "imageBase64",
+          "javaType": "String"
+        },
+        {
+          "name": "expiresInSeconds",
+          "javaType": "long"
+        }
+      ]
+    },
+    {
+      "className": "ForgotPasswordRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/ForgotPasswordRequest.java",
+      "sourceHash": "1617146a5b8a0949f831858815397dab5634f51b43989cdd12812813892d365f",
+      "fields": [
+        {
+          "name": "email",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "LoginRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/LoginRequest.java",
+      "sourceHash": "79bf8dfc8d259703913ce2952f64b79d16a278ba8aea15a7810eeee44ea36a8a",
+      "fields": [
+        {
+          "name": "username",
+          "javaType": "String"
+        },
+        {
+          "name": "password",
+          "javaType": "String"
+        },
+        {
+          "name": "captchaId",
+          "javaType": "String"
+        },
+        {
+          "name": "captchaCode",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "ResetPasswordRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/ResetPasswordRequest.java",
+      "sourceHash": "fedbb8b595be559017415423a86f7ef781cbd052529b2aebac8ca02849e9e52b",
+      "fields": [
+        {
+          "name": "email",
+          "javaType": "String"
+        },
+        {
+          "name": "code",
+          "javaType": "String"
+        },
+        {
+          "name": "newPassword",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "SmsCodeRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/SmsCodeRequest.java",
+      "sourceHash": "23522d3cb7000565c73a6bbec731a3ca8d2c86c85c08c645bdf5ee56ed743f03",
+      "fields": [
+        {
+          "name": "phone",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "SmsLoginRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/SmsLoginRequest.java",
+      "sourceHash": "e85c88298b37b5953da8ce6a765aa5e4e0b37ae675c9e9ad6c73ebbb56ea46e3",
+      "fields": [
+        {
+          "name": "phone",
+          "javaType": "String"
+        },
+        {
+          "name": "code",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "UserDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/account/api/dto/UserDTO.java",
+      "sourceHash": "3893108b491f47861ff33e3883fa853adb32e5d8af14d6aa6b4e73cb10f0f810",
+      "fields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "username",
+          "javaType": "String"
+        },
+        {
+          "name": "displayName",
+          "javaType": "String"
+        },
+        {
+          "name": "email",
+          "javaType": "String"
+        },
+        {
+          "name": "phone",
+          "javaType": "String"
+        },
+        {
+          "name": "avatarUrl",
+          "javaType": "String"
+        },
+        {
+          "name": "bio",
+          "javaType": "String"
+        },
+        {
+          "name": "gender",
+          "javaType": "String"
+        },
+        {
+          "name": "birthday",
+          "javaType": "LocalDate"
+        },
+        {
+          "name": "region",
+          "javaType": "String"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "updatedAt",
+          "javaType": "LocalDateTime"
+        }
+      ]
+    },
+    {
+      "className": "AdminRunSummaryDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/admin/api/dto/AdminRunSummaryDTO.java",
+      "sourceHash": "076e1c23649e6f686adecb56b84b9fd4442a942ce4b82ef613b01d534a78fa55",
+      "fields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "ownerId",
+          "javaType": "Long"
+        },
+        {
+          "name": "ownerUsername",
+          "javaType": "String"
+        },
+        {
+          "name": "workspaceId",
+          "javaType": "Long"
+        },
+        {
+          "name": "sessionId",
+          "javaType": "Long"
+        },
+        {
+          "name": "workflowType",
+          "javaType": "String"
+        },
+        {
+          "name": "status",
+          "javaType": "String"
+        },
+        {
+          "name": "summary",
+          "javaType": "String"
+        },
+        {
+          "name": "error",
+          "javaType": "String"
+        },
+        {
+          "name": "executionMode",
+          "javaType": "String"
+        },
+        {
+          "name": "taskState",
+          "javaType": "String"
+        },
+        {
+          "name": "requestId",
+          "javaType": "String"
+        },
+        {
+          "name": "phase",
+          "javaType": "String"
+        },
+        {
+          "name": "blockingReason",
+          "javaType": "String"
+        },
+        {
+          "name": "startedAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "completedAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "updatedAt",
+          "javaType": "LocalDateTime"
+        }
+      ]
+    },
+    {
+      "className": "AdminSystemSummaryDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/admin/api/dto/AdminSystemSummaryDTO.java",
+      "sourceHash": "83d986284c92042bc6d23549ec5e416e9dfbc9fd29df4b01aee3352e4cbbbab4",
+      "fields": [
+        {
+          "name": "generatedAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "totalUsers",
+          "javaType": "Long"
+        },
+        {
+          "name": "totalWorkspaces",
+          "javaType": "Long"
+        },
+        {
+          "name": "totalSessions",
+          "javaType": "Long"
+        },
+        {
+          "name": "totalRuns",
+          "javaType": "Long"
+        },
+        {
+          "name": "totalArtifacts",
+          "javaType": "Long"
+        },
+        {
+          "name": "totalKnowledgeSources",
+          "javaType": "Long"
+        },
+        {
+          "name": "configuredIntegrationCount",
+          "javaType": "Integer"
+        },
+        {
+          "name": "healthyIntegrationCount",
+          "javaType": "Integer"
+        },
+        {
+          "name": "integrationCount",
+          "javaType": "Integer"
+        },
+        {
+          "name": "workflowRuntimeMode",
+          "javaType": "String"
+        },
+        {
+          "name": "analyticsProvider",
+          "javaType": "String"
+        },
+        {
+          "name": "analyticsMode",
+          "javaType": "String"
+        },
+        {
+          "name": "totalWorkflowTasks",
+          "javaType": "Long"
+        },
+        {
+          "name": "failedWorkflowTaskCount",
+          "javaType": "Long"
+        },
+        {
+          "name": "quotaBlockedCount",
+          "javaType": "Long"
+        },
+        {
+          "name": "defaultDailyQuota",
+          "javaType": "Integer"
+        },
+        {
+          "name": "defaultInitialCredits",
+          "javaType": "Integer"
+        }
+      ]
+    },
+    {
+      "className": "AnalyticsEventBatchRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/analytics/api/dto/AnalyticsEventBatchRequest.java",
+      "sourceHash": "533613ead08928467555e4e25fabd371cf8be062f8ef9b4f95b7cbac5b297172",
+      "fields": [
+        {
+          "name": "events",
+          "javaType": "List<AnalyticsEventRequest>"
+        }
+      ]
+    },
+    {
+      "className": "AnalyticsEventRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/analytics/api/dto/AnalyticsEventRequest.java",
+      "sourceHash": "d5e591a0c49d69de628b8fcb159427ce80998554bcffc46f5f80032b810bdb37",
+      "fields": [
+        {
+          "name": "eventName",
+          "javaType": "String"
+        },
+        {
+          "name": "userId",
+          "javaType": "String"
+        },
+        {
+          "name": "properties",
+          "javaType": "Map<String, Object>"
+        },
+        {
+          "name": "occurredAt",
+          "javaType": "LocalDateTime"
+        }
+      ]
+    },
+    {
+      "className": "AnalyticsIngestResponseDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/analytics/api/dto/AnalyticsIngestResponseDTO.java",
+      "sourceHash": "45a3be1677f359554cdd064efc4932df775a2570bb52ac7d3d32a6253ed071c4",
+      "fields": [
+        {
+          "name": "message",
+          "javaType": "String"
+        },
+        {
+          "name": "acceptedCount",
+          "javaType": "Integer"
+        },
+        {
+          "name": "providerName",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "ArtifactContentDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/artifact/api/dto/ArtifactContentDTO.java",
+      "sourceHash": "897c3bc56f91e3a1da49f1a848b3f257c05d98e883d9abc5b8c4f84359ed9a13",
+      "fields": [
+        {
+          "name": "artifactId",
+          "javaType": "Long"
+        },
+        {
+          "name": "name",
+          "javaType": "String"
+        },
+        {
+          "name": "artifactType",
+          "javaType": "String"
+        },
+        {
+          "name": "storageProvider",
+          "javaType": "String"
+        },
+        {
+          "name": "contentMode",
+          "javaType": "String"
+        },
+        {
+          "name": "content",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "ArtifactDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/artifact/api/dto/ArtifactDTO.java",
+      "sourceHash": "0fa3acdf85e8295b53739572814165f018bee843dd57043b8dec5ff22e358f9f",
+      "fields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "workspaceId",
+          "javaType": "Long"
+        },
+        {
+          "name": "sessionId",
+          "javaType": "Long"
+        },
+        {
+          "name": "runId",
+          "javaType": "Long"
+        },
+        {
+          "name": "userId",
+          "javaType": "Long"
+        },
+        {
+          "name": "name",
+          "javaType": "String"
+        },
+        {
+          "name": "artifactType",
+          "javaType": "String"
+        },
+        {
+          "name": "status",
+          "javaType": "String"
+        },
+        {
+          "name": "storageProvider",
+          "javaType": "String"
+        },
+        {
+          "name": "contentMode",
+          "javaType": "String"
+        },
+        {
+          "name": "storageKey",
+          "javaType": "String"
+        },
+        {
+          "name": "url",
+          "javaType": "String"
+        },
+        {
+          "name": "content",
+          "javaType": "String"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "updatedAt",
+          "javaType": "LocalDateTime"
+        }
+      ]
+    },
+    {
+      "className": "EntitlementStatusDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/entitlement/api/dto/EntitlementStatusDTO.java",
+      "sourceHash": "692ca1b65c69b7147d258c6ed29dbb96c20c802d1a6d2c2a7b8c90c73f7c1909",
+      "fields": [
+        {
+          "name": "workspaceId",
+          "javaType": "Long"
+        },
+        {
+          "name": "dailyQuota",
+          "javaType": "Integer"
+        },
+        {
+          "name": "usedToday",
+          "javaType": "Integer"
+        },
+        {
+          "name": "freeRemaining",
+          "javaType": "Integer"
+        },
+        {
+          "name": "creditBalance",
+          "javaType": "Integer"
+        },
+        {
+          "name": "allowed",
+          "javaType": "Boolean"
+        },
+        {
+          "name": "blockingReason",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "IntegrationStatusDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/integration/api/dto/IntegrationStatusDTO.java",
+      "sourceHash": "38f060ed30131e113a1689e5d73990685512290bd969741aa0c243865483b855",
+      "fields": [
+        {
+          "name": "capability",
+          "javaType": "String"
+        },
+        {
+          "name": "providerName",
+          "javaType": "String"
+        },
+        {
+          "name": "mode",
+          "javaType": "String"
+        },
+        {
+          "name": "configured",
+          "javaType": "Boolean"
+        },
+        {
+          "name": "healthy",
+          "javaType": "Boolean"
+        },
+        {
+          "name": "guidance",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "CreateKnowledgeSourceRequestDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/knowledge/api/dto/CreateKnowledgeSourceRequestDTO.java",
+      "sourceHash": "199195fd9ef7189ff9501c7679769ce0cdd7d2b51507500d898b2f093663fdf1",
+      "fields": [
+        {
+          "name": "title",
+          "javaType": "String"
+        },
+        {
+          "name": "sourceType",
+          "javaType": "String"
+        },
+        {
+          "name": "content",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "KnowledgeMatchDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/knowledge/api/dto/KnowledgeMatchDTO.java",
+      "sourceHash": "20b56ba274d7bb45e64b433352131cb02ea71b410a86d2c3e1d3811724843a04",
+      "fields": [
+        {
+          "name": "sourceId",
+          "javaType": "Long"
+        },
+        {
+          "name": "chunkId",
+          "javaType": "Long"
+        },
+        {
+          "name": "chunkIndex",
+          "javaType": "Integer"
+        },
+        {
+          "name": "title",
+          "javaType": "String"
+        },
+        {
+          "name": "content",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "KnowledgeQueryRequestDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/knowledge/api/dto/KnowledgeQueryRequestDTO.java",
+      "sourceHash": "4c1b69bf95540adc31918743feb400379403e83a634ad1657f7ad1954fce3a1d",
+      "fields": [
+        {
+          "name": "query",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "KnowledgeQueryResponseDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/knowledge/api/dto/KnowledgeQueryResponseDTO.java",
+      "sourceHash": "567fbaa08a651557f0d8b7ad31224670f59f1a616b86ecdae9602d52866671b0",
+      "fields": [
+        {
+          "name": "query",
+          "javaType": "String"
+        },
+        {
+          "name": "answer",
+          "javaType": "String"
+        },
+        {
+          "name": "matches",
+          "javaType": "List<KnowledgeMatchDTO>"
+        }
+      ]
+    },
+    {
+      "className": "KnowledgeSourceDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/knowledge/api/dto/KnowledgeSourceDTO.java",
+      "sourceHash": "3ff9943769dc896742e9cdebd07f6641c6136f42adeea2b24e74bab0061fc6c1",
+      "fields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "workspaceId",
+          "javaType": "Long"
+        },
+        {
+          "name": "userId",
+          "javaType": "Long"
+        },
+        {
+          "name": "title",
+          "javaType": "String"
+        },
+        {
+          "name": "sourceType",
+          "javaType": "String"
+        },
+        {
+          "name": "ingestStatus",
+          "javaType": "String"
+        },
+        {
+          "name": "chunkCount",
+          "javaType": "Integer"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "updatedAt",
+          "javaType": "LocalDateTime"
+        }
+      ]
+    },
+    {
+      "className": "CreateSessionRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/session/api/dto/CreateSessionRequest.java",
+      "sourceHash": "a4ae7cbf5a61c0534cbbc106a2c85cf52b358c52361ef47c05739a304adb282c",
+      "fields": [
+        {
+          "name": "title",
+          "javaType": "String"
+        },
+        {
+          "name": "initialMessage",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "SessionDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/session/api/dto/SessionDTO.java",
+      "sourceHash": "44a45807c9f9e9b81bd3ff0c729e2910dfbd3b833b9ec9173dc689b15abeb2e9",
+      "fields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "workspaceId",
+          "javaType": "Long"
+        },
+        {
+          "name": "title",
+          "javaType": "String"
+        },
+        {
+          "name": "status",
+          "javaType": "String"
+        },
+        {
+          "name": "lastEntryPreview",
+          "javaType": "String"
+        },
+        {
+          "name": "messageCount",
+          "javaType": "long"
+        },
+        {
+          "name": "lastActivityAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "updatedAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "messages",
+          "javaType": "List<SessionMessageDTO>"
+        }
+      ]
+    },
+    {
+      "className": "SessionMessageDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/session/api/dto/SessionMessageDTO.java",
+      "sourceHash": "70ed6ded89974748b51213fd37c606e8a65d9ec92e70a6ca9615a2fe23812650",
+      "fields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "sessionId",
+          "javaType": "Long"
+        },
+        {
+          "name": "role",
+          "javaType": "String"
+        },
+        {
+          "name": "content",
+          "javaType": "String"
+        },
+        {
+          "name": "eventType",
+          "javaType": "String"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        }
+      ]
+    },
+    {
+      "className": "AnalyzeWorkflowIntentRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/workflow/api/dto/AnalyzeWorkflowIntentRequest.java",
+      "sourceHash": "ee661d0f755e39870487074dd06d0fe8d2aef9113e5fcc4d3df3bb7d28fae464",
+      "fields": [
+        {
+          "name": "workflowType",
+          "javaType": "String"
+        },
+        {
+          "name": "input",
+          "javaType": "Map<String, Object>"
+        }
+      ]
+    },
+    {
+      "className": "CreateRunRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/workflow/api/dto/CreateRunRequest.java",
+      "sourceHash": "89304dd98632b72201a8d06af04df1eba3b95a9bb83fbd1735e04ced1e6b7372",
+      "fields": [
+        {
+          "name": "sessionId",
+          "javaType": "Long"
+        },
+        {
+          "name": "workflowType",
+          "javaType": "String"
+        },
+        {
+          "name": "input",
+          "javaType": "Map<String, Object>"
+        }
+      ]
+    },
+    {
+      "className": "RunActionRequest",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/workflow/api/dto/RunActionRequest.java",
+      "sourceHash": "9299befabae074f8f18f9469008f2d4c4d4e962006e44004499104899b4f3002",
+      "fields": [
+        {
+          "name": "action",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "RunBlockedResponseDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/workflow/api/dto/RunBlockedResponseDTO.java",
+      "sourceHash": "e5c4f52ceec9e62b7e0499933cacc9768564cf7c22a329ebc2c8a043a4c44b39",
+      "fields": [
+        {
+          "name": "message",
+          "javaType": "String"
+        },
+        {
+          "name": "blockingReason",
+          "javaType": "String"
+        },
+        {
+          "name": "workspaceId",
+          "javaType": "Long"
+        },
+        {
+          "name": "dailyQuota",
+          "javaType": "Integer"
+        },
+        {
+          "name": "usedToday",
+          "javaType": "Integer"
+        },
+        {
+          "name": "freeRemaining",
+          "javaType": "Integer"
+        },
+        {
+          "name": "creditBalance",
+          "javaType": "Integer"
+        },
+        {
+          "name": "allowed",
+          "javaType": "Boolean"
+        }
+      ]
+    },
+    {
+      "className": "RunDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/workflow/api/dto/RunDTO.java",
+      "sourceHash": "995baf052ef39f2d21caf37104e7a082dd907965d61287269fa401dd56f4b41e",
+      "fields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "workspaceId",
+          "javaType": "Long"
+        },
+        {
+          "name": "sessionId",
+          "javaType": "Long"
+        },
+        {
+          "name": "workflowType",
+          "javaType": "String"
+        },
+        {
+          "name": "status",
+          "javaType": "String"
+        },
+        {
+          "name": "input",
+          "javaType": "Map<String, Object>"
+        },
+        {
+          "name": "summary",
+          "javaType": "String"
+        },
+        {
+          "name": "error",
+          "javaType": "String"
+        },
+        {
+          "name": "executionMode",
+          "javaType": "String"
+        },
+        {
+          "name": "taskState",
+          "javaType": "String"
+        },
+        {
+          "name": "requestId",
+          "javaType": "String"
+        },
+        {
+          "name": "phase",
+          "javaType": "String"
+        },
+        {
+          "name": "blockingReason",
+          "javaType": "String"
+        },
+        {
+          "name": "startedAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "completedAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "updatedAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "events",
+          "javaType": "List<RunEventDTO>"
+        },
+        {
+          "name": "artifacts",
+          "javaType": "List<ArtifactDTO>"
+        }
+      ]
+    },
+    {
+      "className": "RunEventDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/workflow/api/dto/RunEventDTO.java",
+      "sourceHash": "57eb036ddb907db65953fdf05e1c6d0f54245ea34176cb482d86272ce45bb043",
+      "fields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "runId",
+          "javaType": "Long"
+        },
+        {
+          "name": "type",
+          "javaType": "String"
+        },
+        {
+          "name": "step",
+          "javaType": "String"
+        },
+        {
+          "name": "status",
+          "javaType": "String"
+        },
+        {
+          "name": "message",
+          "javaType": "String"
+        },
+        {
+          "name": "delta",
+          "javaType": "Map<String, Object>"
+        },
+        {
+          "name": "output",
+          "javaType": "Map<String, Object>"
+        },
+        {
+          "name": "requestId",
+          "javaType": "String"
+        },
+        {
+          "name": "phase",
+          "javaType": "String"
+        },
+        {
+          "name": "taskState",
+          "javaType": "String"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        }
+      ]
+    },
+    {
+      "className": "WorkflowIntentAnalysisDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/workflow/api/dto/WorkflowIntentAnalysisDTO.java",
+      "sourceHash": "d84b5a02baa7756cde11ea89446867e08dbe77d9b222868222e9a3379ac8b502",
+      "fields": [
+        {
+          "name": "decision",
+          "javaType": "String"
+        },
+        {
+          "name": "normalizedInput",
+          "javaType": "Map<String, Object>"
+        },
+        {
+          "name": "normalizedText",
+          "javaType": "String"
+        },
+        {
+          "name": "suggestedWorkflowType",
+          "javaType": "String"
+        },
+        {
+          "name": "clarificationQuestion",
+          "javaType": "String"
+        },
+        {
+          "name": "requiresConfirmation",
+          "javaType": "Boolean"
+        },
+        {
+          "name": "allowed",
+          "javaType": "Boolean"
+        },
+        {
+          "name": "blockingReason",
+          "javaType": "String"
+        }
+      ]
+    },
+    {
+      "className": "WorkspaceDTO",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/contexts/workspace/api/dto/WorkspaceDTO.java",
+      "sourceHash": "86d0cb1d82a7a2d2d511ce328a1f40a00efce0e5371dd3f561464ff3ae013c32",
+      "fields": [
+        {
+          "name": "id",
+          "javaType": "Long"
+        },
+        {
+          "name": "slug",
+          "javaType": "String"
+        },
+        {
+          "name": "name",
+          "javaType": "String"
+        },
+        {
+          "name": "description",
+          "javaType": "String"
+        },
+        {
+          "name": "personal",
+          "javaType": "boolean"
+        },
+        {
+          "name": "ownerId",
+          "javaType": "Long"
+        },
+        {
+          "name": "createdAt",
+          "javaType": "LocalDateTime"
+        },
+        {
+          "name": "updatedAt",
+          "javaType": "LocalDateTime"
+        }
+      ]
+    },
+    {
+      "className": "MessageResponse",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/shared/dto/MessageResponse.java",
+      "sourceHash": "e608e8fcfd598fe692aa2f4e1bb48b28830fb5214c3a507eed261ac751879050",
+      "fields": [
+        {
+          "name": "message",
+          "javaType": "String"
+        },
+        {
+          "name": "service",
+          "javaType": "String"
+        },
+        {
+          "name": "provider",
+          "javaType": "String"
+        },
+        {
+          "name": "setupRequired",
+          "javaType": "Boolean"
+        }
+      ]
+    },
+    {
+      "className": "PaginationMeta",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/shared/dto/PaginationMeta.java",
+      "sourceHash": "5126fe918ffe0e2dc59cc4947f825f9edb30fe8c33a6ceb616f18c54aecc4fe5",
+      "fields": [
+        {
+          "name": "page",
+          "javaType": "int"
+        },
+        {
+          "name": "size",
+          "javaType": "int"
+        },
+        {
+          "name": "totalItems",
+          "javaType": "long"
+        },
+        {
+          "name": "totalPages",
+          "javaType": "int"
+        },
+        {
+          "name": "hasNext",
+          "javaType": "boolean"
+        },
+        {
+          "name": "hasPrevious",
+          "javaType": "boolean"
+        }
+      ]
+    },
+    {
+      "className": "RetrievalMeta",
+      "sourcePath": "backend/src/main/java/com/quickstart/template/shared/dto/RetrievalMeta.java",
+      "sourceHash": "298c675ea402128ab1cdb299d82295e1ee29fe9cc404a33fea605e05ff8bb226",
+      "fields": [
+        {
+          "name": "scene",
+          "javaType": "String"
+        },
+        {
+          "name": "keyword",
+          "javaType": "String"
+        },
+        {
+          "name": "sortStrategy",
+          "javaType": "String"
+        },
+        {
+          "name": "provider",
+          "javaType": "String"
+        }
+      ]
+    }
+  ]
+}

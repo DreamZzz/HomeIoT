@@ -1,0 +1,46 @@
+{
+  "entityContracts": [
+    {
+      "name": "User",
+      "entity": "backend/src/main/java/com/homeiot/contexts/account/domain/User.java",
+      "dto": "backend/src/main/java/com/homeiot/contexts/account/api/dto/UserDTO.java",
+      "ignoreEntityFields": ["password", "failedLoginAttempts"],
+      "dtoOnlyFields": []
+    },
+    {
+      "name": "Device",
+      "entity": "backend/src/main/java/com/homeiot/contexts/device/domain/Device.java",
+      "dto": "backend/src/main/java/com/homeiot/contexts/device/api/dto/DeviceDTO.java",
+      "ignoreEntityFields": [],
+      "dtoOnlyFields": ["roomName", "categoryType", "categoryName"]
+    },
+    {
+      "name": "DeviceCategory",
+      "entity": "backend/src/main/java/com/homeiot/contexts/device/domain/DeviceCategory.java",
+      "dto": "backend/src/main/java/com/homeiot/contexts/device/api/dto/DeviceCategoryDTO.java",
+      "ignoreEntityFields": [],
+      "dtoOnlyFields": []
+    },
+    {
+      "name": "Home",
+      "entity": "backend/src/main/java/com/homeiot/contexts/home/domain/Home.java",
+      "dto": "backend/src/main/java/com/homeiot/contexts/home/api/dto/HomeDTO.java",
+      "ignoreEntityFields": [],
+      "dtoOnlyFields": []
+    },
+    {
+      "name": "Room",
+      "entity": "backend/src/main/java/com/homeiot/contexts/home/domain/Room.java",
+      "dto": "backend/src/main/java/com/homeiot/contexts/home/api/dto/RoomDTO.java",
+      "ignoreEntityFields": [],
+      "dtoOnlyFields": []
+    },
+    {
+      "name": "HomeMember",
+      "entity": "backend/src/main/java/com/homeiot/contexts/home/domain/HomeMember.java",
+      "dto": "backend/src/main/java/com/homeiot/contexts/home/api/dto/HomeMemberDTO.java",
+      "ignoreEntityFields": [],
+      "dtoOnlyFields": []
+    }
+  ]
+}
